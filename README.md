@@ -147,3 +147,13 @@ Review by [@qbap](https://github.com/qbap) on ONE Jailbreak: https://onejailbrea
   <p><strong>DontEatMyContent preferences</strong> are available in the <strong>YouTube settings</strong>.</p>
   <p>Source code and additional information are available <a href="https://github.com/therealFoxster/DontEatMyContent">in therealFoxster's GitHub repository</a>.</p>
 </details>
+
+
+## Notes
+used link "https://drive.usercontent.google.com/download?export=download&confirm=t&id=_&uuid=_&at=_" for ipa.
+
+upload file to google drive
+
+get download link
+
+fill in form fields in the url
