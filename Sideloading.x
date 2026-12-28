@@ -2,8 +2,8 @@
 #import <Foundation/Foundation.h>
 #import <dlfcn.h>
 
-#define YT_BUNDLE_ID @"com.google.ios.youtube"
-#define YT_NAME @"YouTube"
+#define YT_BUNDLE_ID @"com.7rip7ych.ios.ytlite"
+#define YT_NAME @"YTLite"
 
 @interface SSOConfiguration : NSObject
 @end
